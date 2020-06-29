@@ -5,7 +5,7 @@
     * [Аугментации]
     * [Слияние датасетов]
   * [English]
-    * [Home]
+    * [Home](https://github.com/ogoun/darkset/wiki/Home)
     * [View dataset]
     * [Create dataset]
     * [Augmentations]
