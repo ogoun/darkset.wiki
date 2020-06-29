@@ -1,1 +1,1 @@
-Increased set of augmentations.
+To increase set of augmentations.
