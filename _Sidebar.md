@@ -1,6 +1,6 @@
   * Russian
     * [Общие сведения](https://github.com/ogoun/darkset/wiki/Общие-сведения)
-    * Просмотр датасета
+    * [Просмотр датасета](https://github.com/ogoun/darkset/wiki/Просмотр-датасета)
     * [Создание датасета](https://github.com/ogoun/darkset/wiki/Создание-датасета)
     * [Слияние датасетов](https://github.com/ogoun/darkset/wiki/Слияние-датасетов)
   * English
