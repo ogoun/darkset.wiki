@@ -3,7 +3,7 @@
     * Просмотр датасета
     * [Создание датасета](https://github.com/ogoun/darkset/wiki/Создание-датасета)
     * Аугментации
-    * Слияние датасетов
+    * [Слияние датасетов](https://github.com/ogoun/darkset/wiki/Слияние-датасетов)
   * English
     * [Home](https://github.com/ogoun/darkset/wiki/Home)
     * View dataset
